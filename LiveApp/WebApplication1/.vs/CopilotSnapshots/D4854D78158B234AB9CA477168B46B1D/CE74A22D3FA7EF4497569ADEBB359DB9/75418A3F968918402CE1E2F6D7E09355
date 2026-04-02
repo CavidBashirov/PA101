@@ -1,0 +1,108 @@
+﻿@{
+    ViewData["Title"] = "Chat";
+}
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-8 mx-auto">
+            <h1>@ViewData["Title"]</h1>
+
+            <div class="card">
+                <div class="card-body">
+                    <div id="messagesList" style="height: 400px; overflow-y: auto; border: 1px solid #ddd; padding: 10px; margin-bottom: 15px; background-color: #f8f9fa;">
+                        <!-- Messages will appear here -->
+                    </div>
+
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control" id="userInput" placeholder="Enter your name">
+                    </div>
+
+                    <div class="input-group">
+                        <input type="text" class="form-control" id="messageInput" placeholder="Type a message...">
+                        <button class="btn btn-primary" type="button" id="sendButton">Send</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+    <script>
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/chatHub")
+            .withAutomaticReconnect()
+            .build();
+
+        let username = '';
+
+        connection.on("ReceiveMessage", function (user, message) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = 'mb-2';
+            messageDiv.innerHTML = `<strong>${escapeHtml(user)}:</strong> ${escapeHtml(message)}`;
+
+            const messagesList = document.getElementById('messagesList');
+            messagesList.appendChild(messageDiv);
+            messagesList.scrollTop = messagesList.scrollHeight;
+        });
+
+        connection.on("UserConnected", function (connectionId) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = 'mb-2 text-muted small';
+            messageDiv.innerHTML = `<em>A user connected</em>`;
+
+            const messagesList = document.getElementById('messagesList');
+            messagesList.appendChild(messageDiv);
+            messagesList.scrollTop = messagesList.scrollHeight;
+        });
+
+        connection.on("UserDisconnected", function (connectionId) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = 'mb-2 text-muted small';
+            messageDiv.innerHTML = `<em>A user disconnected</em>`;
+
+            const messagesList = document.getElementById('messagesList');
+            messagesList.appendChild(messageDiv);
+            messagesList.scrollTop = messagesList.scrollHeight;
+        });
+
+        connection.start().catch(err => console.error(err.toString()));
+
+        document.getElementById('sendButton').addEventListener('click', function () {
+            const userInput = document.getElementById('userInput').value.trim();
+            const messageInput = document.getElementById('messageInput').value.trim();
+
+            if (!userInput) {
+                alert('Please enter your name');
+                return;
+            }
+
+            if (!messageInput) {
+                alert('Please enter a message');
+                return;
+            }
+
+            username = userInput;
+            connection.invoke("SendMessage", username, messageInput).catch(err => console.error(err.toString()));
+            document.getElementById('messageInput').value = '';
+        });
+
+        document.getElementById('messageInput').addEventListener('keypress', function (e) {
+            if (e.key === 'Enter') {
+                document.getElementById('sendButton').click();
+            }
+        });
+
+        function escapeHtml(text) {
+            const map = {
+                '&': '&amp;',
+                '<': '&lt;',
+                '>': '&gt;',
+                '"': '&quot;',
+                "'": '&#039;'
+            };
+            return text.replace(/[&<>"']/g, m => map[m]);
+        }
+    </script>
+}

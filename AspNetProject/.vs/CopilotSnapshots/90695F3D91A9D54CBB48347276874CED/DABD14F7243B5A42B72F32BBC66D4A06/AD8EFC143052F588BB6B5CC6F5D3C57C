@@ -1,0 +1,19 @@
+﻿"use strict";
+
+let deleteBtns = document.querySelectorAll(".delete-author-btn");
+
+deleteBtns.forEach(btn => {
+    btn.addEventListener("click", function(e) {
+        let authorId = parseInt(this.getAttribute("data-id"));
+        fetch(`/Admin/Author/Delete/${authorId}`, {
+             method: 'POST',
+             headers: {
+            'Content-Type': 'application/json',
+             }
+        })
+        .then(response => {
+             btn.parentNode.parentNode.remove(); 
+        })
+    })
+
+});

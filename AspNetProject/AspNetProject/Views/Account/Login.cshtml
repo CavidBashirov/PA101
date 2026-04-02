@@ -1,0 +1,45 @@
+﻿@model LoginVM
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="container mt-5">
+    <div class="validation-area d-flex justify-content-center">
+        <div class="text-danger" style="width: 500px;
+        background: darkgrey;
+        padding: 10px;" asp-validation-summary="ModelOnly"></div>
+    </div>
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card">
+                <div class="card-body p-5">
+                    <h2 class="card-title text-center mb-4">Login</h2>
+
+                    <form method="post" asp-action="Login">
+                        <div class="form-group mb-3">
+                            <label asp-for="EmailOrUserName" class="form-label">Email or Username</label>
+                            <input asp-for="EmailOrUserName" class="form-control" placeholder="Enter your email or username">
+                            <span asp-validation-for="EmailOrUserName" class="text-danger"></span>
+                        </div>
+
+                        <div class="form-group mb-3">
+                            <label asp-for="Password" class="form-label">Password</label>
+                            <input asp-for="Password" type="password" class="form-control" placeholder="Enter your password">
+                            <span asp-validation-for="Password" class="text-danger"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 mb-3">Login</button>
+                    </form>
+
+                    <hr>
+
+                    <p class="text-center">Don't have an account? 
+                        <a asp-action="Register">Register here</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

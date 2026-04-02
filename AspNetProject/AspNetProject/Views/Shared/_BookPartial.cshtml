@@ -1,0 +1,28 @@
+﻿@model IEnumerable<Book>
+@foreach (var item in Model)
+{
+	<div class="col-md-3">
+
+		<a asp-controller="Book" asp-action="Index" asp-route-id="@item.Id">
+			<div class="product-item">
+				<figure class="product-style">
+					<img src="~/client/images/@item.BookImages.FirstOrDefault(m => m.IsMain).Name" alt="Books" class="product-item">
+					<button type="button" class="add-to-cart" data-product-tile="add-to-cart">
+						Add to
+						Cart
+					</button>
+				</figure>
+				<figcaption>
+					<h3>@item.Name</h3>
+					@foreach (var bookAuthor in item.BookAuthors)
+					{
+						<span>@bookAuthor.Author.FullName</span>
+					}
+										
+					<div class="item-price">$ @item.Price</div>
+				</figcaption>
+			</div>
+		</a>
+							
+	</div>
+}

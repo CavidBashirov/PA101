@@ -1,0 +1,46 @@
+﻿@using AspNetProject.ViewModels.Accounts
+@model List<UserVM>
+
+<div class="container mt-5">
+    <div class="card-body">
+        <a asp-action="Create" class="btn btn-success">Add User</a>
+        <div class="table-responsive mt-2">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Full Name</th>
+                        <th>Username</th>
+                        <th>Roles</th>
+                        <th>Operations</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.FullName</td>
+                            <td>@item.UserName</td>
+                            <td>
+                                @if (item.Roles.Any())
+                                {
+                                    @foreach (var role in item.Roles)
+                                    {
+                                        <span class="badge bg-info">@role</span>
+                                    }
+                                }
+                                else
+                                {
+                                    <span class="text-muted">No Roles</span>
+                                }
+                            </td>
+                            <td>
+                                <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-warning btn-sm">Edit</a>
+                                <button data-id="@item.Id" class="btn btn-danger btn-sm delete-user-btn">Delete</button>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

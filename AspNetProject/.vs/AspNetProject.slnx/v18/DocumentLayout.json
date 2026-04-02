@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\PA101\\AspNetProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BADD0D19-FA53-B2BA-3024-159BF774080B}|AspNetProject\\AspNetProject.csproj|c:\\pa101\\aspnetproject\\aspnetproject\\services\\interfaces\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BADD0D19-FA53-B2BA-3024-159BF774080B}|AspNetProject\\AspNetProject.csproj|solutionrelative:aspnetproject\\services\\interfaces\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BADD0D19-FA53-B2BA-3024-159BF774080B}|AspNetProject\\AspNetProject.csproj|c:\\pa101\\aspnetproject\\aspnetproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BADD0D19-FA53-B2BA-3024-159BF774080B}|AspNetProject\\AspNetProject.csproj|solutionrelative:aspnetproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IFileService.cs",
+              "DocumentMoniker": "C:\\PA101\\AspNetProject\\AspNetProject\\Services\\Interfaces\\IFileService.cs",
+              "RelativeDocumentMoniker": "AspNetProject\\Services\\Interfaces\\IFileService.cs",
+              "ToolTip": "C:\\PA101\\AspNetProject\\AspNetProject\\Services\\Interfaces\\IFileService.cs",
+              "RelativeToolTip": "AspNetProject\\Services\\Interfaces\\IFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T07:55:18.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\PA101\\AspNetProject\\AspNetProject\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "AspNetProject\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\PA101\\AspNetProject\\AspNetProject\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "AspNetProject\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAgwFAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T07:50:58.58Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

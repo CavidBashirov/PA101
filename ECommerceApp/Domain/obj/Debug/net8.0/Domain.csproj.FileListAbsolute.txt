@@ -1,0 +1,12 @@
+C:\PA101\ECommerceApp\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\PA101\ECommerceApp\Domain\bin\Debug\net8.0\Domain.dll
+C:\PA101\ECommerceApp\Domain\bin\Debug\net8.0\Domain.pdb
+C:\PA101\ECommerceApp\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\PA101\ECommerceApp\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\PA101\ECommerceApp\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\PA101\ECommerceApp\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\PA101\ECommerceApp\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\PA101\ECommerceApp\Domain\obj\Debug\net8.0\Domain.dll
+C:\PA101\ECommerceApp\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\PA101\ECommerceApp\Domain\obj\Debug\net8.0\Domain.pdb
+C:\PA101\ECommerceApp\Domain\obj\Debug\net8.0\ref\Domain.dll

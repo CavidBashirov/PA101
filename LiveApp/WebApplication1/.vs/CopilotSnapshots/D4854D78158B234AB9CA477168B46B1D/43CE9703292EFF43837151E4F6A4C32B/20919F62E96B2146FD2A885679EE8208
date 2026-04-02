@@ -1,0 +1,12 @@
+﻿using Microsoft.AspNetCore.SignalR;
+
+namespace WebApplication1.Hubs
+{
+    public class ChatHub : Hub
+    {
+        public async Task SendChatMessage(string username, string message, string group)
+        {
+            await Clients.All.SendAsync("ReceiveChatMessage", username, message, DateTime.Now.ToString("HH:mm:ss"), group);
+        }
+    }
+}

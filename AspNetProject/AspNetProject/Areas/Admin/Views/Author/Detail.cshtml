@@ -1,0 +1,11 @@
+﻿@model AuthorDetailVM
+<div class="container mt-5">
+    <h1>FullName : @Model.FullName </h1>
+    <h3>Age : @Model.Age</h3>
+    <ul class="list-group mt-3">
+        @foreach (var item in Model.Books)
+        {
+            <li class="list-group-item">@item</li>
+        }
+    </ul>
+</div>

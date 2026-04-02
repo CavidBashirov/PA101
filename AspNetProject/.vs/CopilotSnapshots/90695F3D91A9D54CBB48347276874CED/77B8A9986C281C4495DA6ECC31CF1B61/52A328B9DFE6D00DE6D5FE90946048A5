@@ -1,0 +1,57 @@
+﻿using AspNetProject.Data;
+using AspNetProject.Exceptions;
+using AspNetProject.Models;
+using AspNetProject.Services.Interfaces;
+using AspNetProject.ViewModels.Books;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+
+namespace AspNetProject.Areas.Admin.Controllers
+{
+    [Area("Admin")]
+    public class BookController : Controller
+    {
+        private readonly AppDbContext _context;
+        private readonly IBookService _bookService;
+
+        public BookController(IBookService bookService, AppDbContext context)
+        {
+            _bookService = bookService;
+            _context = context;
+        }
+
+        [HttpGet]
+        public async Task<IActionResult> Index()
+        {
+            var books = await _bookService.GetAllAsync();
+
+            var bookVMs = books.Select(b => new BookVM
+            {
+                Id = b.Id,
+                Name = b.Name,
+                Description = b.Description,
+                Price = b.Price,
+                CategoryName = b.Category?.Name ?? "N/A",
+                MainImage = b.BookImages?.FirstOrDefault(bi => bi.IsMain)?.Name ?? string.Empty,
+                IsFeatured = b.IsFeatured,
+                Authors = b.BookAuthors?.Select(ba => ba.Author.FullName).ToList() ?? new List<string>()
+            }).ToList();
+
+            return View(bookVMs);
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> Delete(int id)
+        {
+            var book = await _context.Books.FirstOrDefaultAsync(m => m.Id == id);
+            if (book == null)
+            {
+                return NotFound();
+            }
+
+            _context.Books.Remove(book);
+            await _context.SaveChangesAsync();
+            return Ok();
+        }
+    }
+}

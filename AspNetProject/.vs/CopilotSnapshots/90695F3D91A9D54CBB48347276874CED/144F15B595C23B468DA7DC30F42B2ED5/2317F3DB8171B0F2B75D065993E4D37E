@@ -1,0 +1,35 @@
+﻿@using AspNetProject.ViewModels.Brand
+@model IEnumerable<BrandVM>
+<div class="container mt-5">
+    <div class="card-body">
+        <a asp-action="Create" class="btn btn-success">Create</a>
+        <div class="table-responsive mt-2">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Image</th>
+                        <th>Operations</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>
+                                @if (!string.IsNullOrEmpty(item.Image))
+                                {
+                                    <img src="@item.Image" alt="Brand Image" style="max-width: 100px; max-height: 100px;" />
+                                }
+                            </td>
+                            <td>
+                                <a asp-action="Detail" asp-route-id="@item.Id" class="btn btn-primary">Info</a>
+                                <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-warning">Edit</a>
+                                <button data-id="@item.Id" class="btn btn-danger delete-brand-btn">Delete</button>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

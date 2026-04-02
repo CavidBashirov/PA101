@@ -1,0 +1,17 @@
+C:\PA101\ECommerceApp\Repository\bin\Debug\net8.0\Repository.deps.json
+C:\PA101\ECommerceApp\Repository\bin\Debug\net8.0\Repository.runtimeconfig.json
+C:\PA101\ECommerceApp\Repository\bin\Debug\net8.0\Repository.dll
+C:\PA101\ECommerceApp\Repository\bin\Debug\net8.0\Repository.pdb
+C:\PA101\ECommerceApp\Repository\bin\Debug\net8.0\Domain.dll
+C:\PA101\ECommerceApp\Repository\bin\Debug\net8.0\Domain.pdb
+C:\PA101\ECommerceApp\Repository\obj\Debug\net8.0\Repository.csproj.AssemblyReference.cache
+C:\PA101\ECommerceApp\Repository\obj\Debug\net8.0\Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\PA101\ECommerceApp\Repository\obj\Debug\net8.0\Repository.AssemblyInfoInputs.cache
+C:\PA101\ECommerceApp\Repository\obj\Debug\net8.0\Repository.AssemblyInfo.cs
+C:\PA101\ECommerceApp\Repository\obj\Debug\net8.0\Repository.csproj.CoreCompileInputs.cache
+C:\PA101\ECommerceApp\Repository\obj\Debug\net8.0\Repository.csproj.Up2Date
+C:\PA101\ECommerceApp\Repository\obj\Debug\net8.0\Repository.dll
+C:\PA101\ECommerceApp\Repository\obj\Debug\net8.0\refint\Repository.dll
+C:\PA101\ECommerceApp\Repository\obj\Debug\net8.0\Repository.pdb
+C:\PA101\ECommerceApp\Repository\obj\Debug\net8.0\Repository.genruntimeconfig.cache
+C:\PA101\ECommerceApp\Repository\obj\Debug\net8.0\ref\Repository.dll

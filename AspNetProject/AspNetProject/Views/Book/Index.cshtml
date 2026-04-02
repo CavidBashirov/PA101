@@ -1,0 +1,40 @@
+﻿@model Book
+<div class="container py-5">
+    <div class="row">
+        <!-- Product Images -->
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <img src="~/client/images/@Model.BookImages.FirstOrDefault(m => m.IsMain).Name" class="card-img-top" alt="Product Image">
+                <div class="card-body">
+                    <div class="row g-2">
+                        @foreach (var item in Model.BookImages)
+                        {
+                            <div class="col-3">
+                                <img src="~/client/images/@item.Name" class="img-thumbnail" alt="Thumbnail 1">
+                            </div>
+                        }
+                     
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Details -->
+        <div class="col-md-6">
+            <h1 class="h2 mb-3">@Model.Name</h1>
+            <div class="mb-3">
+                <span class="h4 me-2">$@Model.Price</span>
+            </div>
+            <p class="mb-4">
+                Category: @Model.Category.Name
+            </p>
+            <p class="mb-4">
+                Description : @Model.Description
+            </p>
+            <p class="mb-4">
+                Authors : @string.Join(", ", Model.BookAuthors.Select(ba => ba.Author.FullName))
+            </p>
+
+        </div>
+    </div>
+</div>

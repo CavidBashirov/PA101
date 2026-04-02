@@ -1,0 +1,80 @@
+@model IEnumerable<BookVM>
+
+<div class="container mt-5">
+    <div class="card-body">
+        <a asp-action="Create" class="btn btn-success">Create</a>
+        <div class="table-responsive mt-2">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Image</th>
+                        <th>Name</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                        <th>Category</th>
+                        <th>Authors</th>
+                        <th>Featured</th>
+                        <th>Operations</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>
+                                @if (!string.IsNullOrEmpty(item.MainImage))
+                                {
+                                    <img src="~/client/images/@item.MainImage" alt="@item.Name" style="max-width: 80px; max-height: 80px;" />
+                                }
+                                else
+                                {
+                                    <span class="text-muted">No Image</span>
+                                }
+                            </td>
+                            <td>@item.Name</td>
+                            <td>
+                                @if (item.Description.Length > 50)
+                                {
+                                    @item.Description.Substring(0, 50)<text>...</text>
+                                }
+                                else
+                                {
+                                    @item.Description
+                                }
+                            </td>
+                            <td>$@item.Price</td>
+                            <td>@item.CategoryName</td>
+                            <td>
+                                @if (item.Authors.Any())
+                                {
+                                    <span class="badge bg-info">
+                                        @string.Join(", ", item.Authors)
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span class="text-muted">No Authors</span>
+                                }
+                            </td>
+                            <td>
+                                @if (item.IsFeatured)
+                                {
+                                    <span class="badge bg-success">Yes</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-secondary">No</span>
+                                }
+                            </td>
+                            <td>
+                                <a asp-action="Detail" asp-route-id="@item.Id" class="btn btn-primary btn-sm">Info</a>
+                                <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-warning btn-sm">Edit</a>
+                                <button data-id="@item.Id" class="btn btn-danger btn-sm delete-book-btn">Delete</button>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

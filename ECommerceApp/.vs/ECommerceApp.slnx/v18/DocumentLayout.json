@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\PA101\\ECommerceApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\pa101\\ecommerceapp\\service\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\pa101\\ecommerceapp\\service\\helpers\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\helpers\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131EBA69-7C15-47B2-57DA-6026E9375850}|ECommerceApp\\ECommerceApp.csproj|c:\\pa101\\ecommerceapp\\ecommerceapp\\controllers\\admin\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131EBA69-7C15-47B2-57DA-6026E9375850}|ECommerceApp\\ECommerceApp.csproj|solutionrelative:ecommerceapp\\controllers\\admin\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131EBA69-7C15-47B2-57DA-6026E9375850}|ECommerceApp\\ECommerceApp.csproj|c:\\pa101\\ecommerceapp\\ecommerceapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131EBA69-7C15-47B2-57DA-6026E9375850}|ECommerceApp\\ECommerceApp.csproj|solutionrelative:ecommerceapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131EBA69-7C15-47B2-57DA-6026E9375850}|ECommerceApp\\ECommerceApp.csproj|c:\\pa101\\ecommerceapp\\ecommerceapp\\controllers\\client\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131EBA69-7C15-47B2-57DA-6026E9375850}|ECommerceApp\\ECommerceApp.csproj|solutionrelative:ecommerceapp\\controllers\\client\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{131EBA69-7C15-47B2-57DA-6026E9375850}|ECommerceApp\\ECommerceApp.csproj|c:\\pa101\\ecommerceapp\\ecommerceapp\\controllers\\client\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{131EBA69-7C15-47B2-57DA-6026E9375850}|ECommerceApp\\ECommerceApp.csproj|solutionrelative:ecommerceapp\\controllers\\client\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\PA101\\ECommerceApp\\Service\\Helpers\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Service\\Helpers\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\PA101\\ECommerceApp\\Service\\Helpers\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "Service\\Helpers\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:17:17.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\PA101\\ECommerceApp\\Service\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\PA101\\ECommerceApp\\Service\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Service\\Services\\CategoryService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwC4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:16:41.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\PA101\\ECommerceApp\\ECommerceApp\\Controllers\\Admin\\CategoryController.cs",
+              "RelativeDocumentMoniker": "ECommerceApp\\Controllers\\Admin\\CategoryController.cs",
+              "ToolTip": "C:\\PA101\\ECommerceApp\\ECommerceApp\\Controllers\\Admin\\CategoryController.cs",
+              "RelativeToolTip": "ECommerceApp\\Controllers\\Admin\\CategoryController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:15:57.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\PA101\\ECommerceApp\\ECommerceApp\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerceApp\\Program.cs",
+              "ToolTip": "C:\\PA101\\ECommerceApp\\ECommerceApp\\Program.cs",
+              "RelativeToolTip": "ECommerceApp\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:14:03.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "C:\\PA101\\ECommerceApp\\ECommerceApp\\Controllers\\Client\\BaseController.cs",
+              "RelativeDocumentMoniker": "ECommerceApp\\Controllers\\Client\\BaseController.cs",
+              "ToolTip": "C:\\PA101\\ECommerceApp\\ECommerceApp\\Controllers\\Client\\BaseController.cs",
+              "RelativeToolTip": "ECommerceApp\\Controllers\\Client\\BaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:13:22.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\PA101\\ECommerceApp\\ECommerceApp\\Controllers\\Client\\CategoryController.cs",
+              "RelativeDocumentMoniker": "ECommerceApp\\Controllers\\Client\\CategoryController.cs",
+              "ToolTip": "C:\\PA101\\ECommerceApp\\ECommerceApp\\Controllers\\Client\\CategoryController.cs",
+              "RelativeToolTip": "ECommerceApp\\Controllers\\Client\\CategoryController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA0wBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:11:28.049Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
